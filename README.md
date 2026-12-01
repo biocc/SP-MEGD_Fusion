@@ -1,10 +1,11 @@
 > [!IMPORTANT]
 > **Fusion 2.0 update (December 2026)**
 >
-> Development of the Fusion 2.0 algorithm is complete. This version improves the stability of antibody sequence assembly and makes the results easier to explore through interactive visualizations. We plan to release the desktop application to the public within the next **one to two months**.
+> Development of the Fusion 2.0 algorithm is complete. This version improves the stability of antibody sequence assembly and makes the results easier to explore through interactive visualizations. The three supported assembly modes are **HCD**, **EThcD**, and **HCD+EThcD**.
 >
-> **Try Fusion 2.0 now** by submitting your data through [XA-Novo](https://xa-novo.com/). Within **two weeks of submission**, we will send your analysis report to the email address you provide.
-
+> We plan to release the desktop application to the public within the next **one to two months**.
+>
+> **Try Fusion 2.0 now** by submitting your data through [XA-Novo](https://xa-novo.com/). We will send your analysis report to the email address you provide **within two weeks of submission**.
 
 ## Contents
 
